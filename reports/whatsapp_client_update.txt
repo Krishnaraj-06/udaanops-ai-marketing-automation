@@ -1,0 +1,5 @@
+Hi Nova Institute team, here is the Digital Udaan performance update for 16-29 Nov 2026.
+Total spend was ₹1,64,922 (87.26% utilisation), delivering 304 valid leads at an average of 21.71 leads/day (vs 25/day goal), while Cost Per Valid Lead was ₹542.51 (well below the ₹800 target).
+Google Search (Brand) performed best (102 leads at ₹204.21 CPVL), while Google Performance Max performed worst (37 leads at ₹1,543.68 CPVL).
+Alerts: 13 total, notably a Nov 26 Google Ads platform tracking issue resulting in 0 platform leads, alongside ongoing PMax high CPVL and overspend.
+Next steps: Increase Search Brand budget (approved), refresh Meta creatives (approved), increase MBA Search target CPA by +5% (auto-approved), and cut PMax budget by 50% or pause pending audit (currently rejected).

@@ -1,0 +1,145 @@
+[
+  {
+    "Campaign": "Google Performance Max",
+    "Date": "2026-11-16",
+    "Alert Type": "High Cost Per Valid Lead (> ₹1,200)",
+    "Severity": "High",
+    "Supporting Metrics": "Spend: ₹3,968 | Valid CRM Leads: 3 | CPVL: ₹1,322.67 | Platform Leads: 19 | CRM Total: 8",
+    "Explanation": "Daily cost per valid CRM lead reached ₹1,322.67 on 2026-11-16, exceeding the ₹1,200 alert threshold (and 50%+ above the ₹800 client goal). Platform reported 19 leads, but only 3 of 8 CRM enquiries were Valid.",
+    "Recommended Action": "Review search terms/placements and lead quality filters; propose budget cut or pause via Change Log (requires human approval).",
+    "Status": "Logged",
+    "Created At": "2026-12-11T12:07:24+00:00"
+  },
+  {
+    "Campaign": "Google Performance Max",
+    "Date": "2026-11-19",
+    "Alert Type": "High Cost Per Valid Lead (> ₹1,200)",
+    "Severity": "High",
+    "Supporting Metrics": "Spend: ₹3,976 | Valid CRM Leads: 1 | CPVL: ₹3,976.00 | Platform Leads: 21 | CRM Total: 9",
+    "Explanation": "Daily cost per valid CRM lead reached ₹3,976.00 on 2026-11-19, exceeding the ₹1,200 alert threshold (and 50%+ above the ₹800 client goal). Platform reported 21 leads, but only 1 of 9 CRM enquiries were Valid.",
+    "Recommended Action": "Review search terms/placements and lead quality filters; propose budget cut or pause via Change Log (requires human approval).",
+    "Status": "Logged",
+    "Created At": "2026-12-11T12:07:24+00:00"
+  },
+  {
+    "Campaign": "Google Performance Max",
+    "Date": "2026-11-20",
+    "Alert Type": "High Cost Per Valid Lead (> ₹1,200)",
+    "Severity": "High",
+    "Supporting Metrics": "Spend: ₹5,612 | Valid CRM Leads: 2 | CPVL: ₹2,806.00 | Platform Leads: 29 | CRM Total: 11",
+    "Explanation": "Daily cost per valid CRM lead reached ₹2,806.00 on 2026-11-20, exceeding the ₹1,200 alert threshold (and 50%+ above the ₹800 client goal). Platform reported 29 leads, but only 2 of 11 CRM enquiries were Valid.",
+    "Recommended Action": "Review search terms/placements and lead quality filters; propose budget cut or pause via Change Log (requires human approval).",
+    "Status": "Logged",
+    "Created At": "2026-12-11T12:07:24+00:00"
+  },
+  {
+    "Campaign": "Google Performance Max",
+    "Date": "2026-11-20",
+    "Alert Type": "Daily Budget Overspend (> 120%)",
+    "Severity": "High",
+    "Supporting Metrics": "Spend: ₹5,612 | Daily Budget: ₹4,000 | Utilisation: 140.3% | Valid CRM Leads: 2",
+    "Explanation": "Campaign spent ₹5,612 against a ₹4,000 daily budget (140.3% utilisation) on 2026-11-20, exceeding the 120% agency ceiling.",
+    "Recommended Action": "Verify platform daily budget pacing/overdelivery and apply spend cap or budget reduction via human-approved Change Log entry.",
+    "Status": "Logged",
+    "Created At": "2026-12-11T12:07:24+00:00"
+  },
+  {
+    "Campaign": "Google Performance Max",
+    "Date": "2026-11-21",
+    "Alert Type": "High Cost Per Valid Lead (> ₹1,200)",
+    "Severity": "High",
+    "Supporting Metrics": "Spend: ₹3,943 | Valid CRM Leads: 1 | CPVL: ₹3,943.00 | Platform Leads: 21 | CRM Total: 7",
+    "Explanation": "Daily cost per valid CRM lead reached ₹3,943.00 on 2026-11-21, exceeding the ₹1,200 alert threshold (and 50%+ above the ₹800 client goal). Platform reported 21 leads, but only 1 of 7 CRM enquiries were Valid.",
+    "Recommended Action": "Review search terms/placements and lead quality filters; propose budget cut or pause via Change Log (requires human approval).",
+    "Status": "Logged",
+    "Created At": "2026-12-11T12:07:24+00:00"
+  },
+  {
+    "Campaign": "Google Performance Max",
+    "Date": "2026-11-23",
+    "Alert Type": "High Cost Per Valid Lead (> ₹1,200)",
+    "Severity": "High",
+    "Supporting Metrics": "Spend: ₹3,954 | Valid CRM Leads: 2 | CPVL: ₹1,977.00 | Platform Leads: 21 | CRM Total: 7",
+    "Explanation": "Daily cost per valid CRM lead reached ₹1,977.00 on 2026-11-23, exceeding the ₹1,200 alert threshold (and 50%+ above the ₹800 client goal). Platform reported 21 leads, but only 2 of 7 CRM enquiries were Valid.",
+    "Recommended Action": "Review search terms/placements and lead quality filters; propose budget cut or pause via Change Log (requires human approval).",
+    "Status": "Logged",
+    "Created At": "2026-12-11T12:07:24+00:00"
+  },
+  {
+    "Campaign": "Google Performance Max",
+    "Date": "2026-11-26",
+    "Alert Type": "Zero Platform Leads With Clicks",
+    "Severity": "High",
+    "Supporting Metrics": "Clicks: 265 | Platform Leads: 0 | Spend: ₹3,975 | CRM Enquiries: 9 (Valid: 3)",
+    "Explanation": "Platform reported 0 leads despite 265 clicks and ₹3,975 spend, whereas CRM captured 9 enquiries (3 Valid CRM leads) on 2026-11-26. This points to a platform conversion tracking/tag outage rather than zero demand.",
+    "Recommended Action": "Audit Google/Meta conversion tags and GTM triggers for 2026-11-26 immediately; reconcile platform conversion import with CRM.",
+    "Status": "Logged",
+    "Created At": "2026-12-11T12:07:24+00:00"
+  },
+  {
+    "Campaign": "Google Performance Max",
+    "Date": "2026-11-26",
+    "Alert Type": "High Cost Per Valid Lead (> ₹1,200)",
+    "Severity": "High",
+    "Supporting Metrics": "Spend: ₹3,975 | Valid CRM Leads: 3 | CPVL: ₹1,325.00 | Platform Leads: 0 | CRM Total: 9",
+    "Explanation": "Daily cost per valid CRM lead reached ₹1,325.00 on 2026-11-26, exceeding the ₹1,200 alert threshold (and 50%+ above the ₹800 client goal). Platform reported 0 leads, but only 3 of 9 CRM enquiries were Valid.",
+    "Recommended Action": "Review search terms/placements and lead quality filters; propose budget cut or pause via Change Log (requires human approval).",
+    "Status": "Logged",
+    "Created At": "2026-12-11T12:07:24+00:00"
+  },
+  {
+    "Campaign": "Google Search – Brand",
+    "Date": "2026-11-26",
+    "Alert Type": "Zero Platform Leads With Clicks",
+    "Severity": "High",
+    "Supporting Metrics": "Clicks: 66 | Platform Leads: 0 | Spend: ₹1,482 | CRM Enquiries: 8 (Valid: 8)",
+    "Explanation": "Platform reported 0 leads despite 66 clicks and ₹1,482 spend, whereas CRM captured 8 enquiries (8 Valid CRM leads) on 2026-11-26. This points to a platform conversion tracking/tag outage rather than zero demand.",
+    "Recommended Action": "Audit Google/Meta conversion tags and GTM triggers for 2026-11-26 immediately; reconcile platform conversion import with CRM.",
+    "Status": "Logged",
+    "Created At": "2026-12-11T12:07:24+00:00"
+  },
+  {
+    "Campaign": "Google Search – MBA Admissions",
+    "Date": "2026-11-26",
+    "Alert Type": "Zero Platform Leads With Clicks",
+    "Severity": "High",
+    "Supporting Metrics": "Clicks: 56 | Platform Leads: 0 | Spend: ₹1,793 | CRM Enquiries: 3 (Valid: 3)",
+    "Explanation": "Platform reported 0 leads despite 56 clicks and ₹1,793 spend, whereas CRM captured 3 enquiries (3 Valid CRM leads) on 2026-11-26. This points to a platform conversion tracking/tag outage rather than zero demand.",
+    "Recommended Action": "Audit Google/Meta conversion tags and GTM triggers for 2026-11-26 immediately; reconcile platform conversion import with CRM.",
+    "Status": "Logged",
+    "Created At": "2026-12-11T12:07:24+00:00"
+  },
+  {
+    "Campaign": "Google Performance Max",
+    "Date": "2026-11-27",
+    "Alert Type": "High Cost Per Valid Lead (> ₹1,200)",
+    "Severity": "High",
+    "Supporting Metrics": "Spend: ₹3,959 | Valid CRM Leads: 1 | CPVL: ₹3,959.00 | Platform Leads: 20 | CRM Total: 8",
+    "Explanation": "Daily cost per valid CRM lead reached ₹3,959.00 on 2026-11-27, exceeding the ₹1,200 alert threshold (and 50%+ above the ₹800 client goal). Platform reported 20 leads, but only 1 of 8 CRM enquiries were Valid.",
+    "Recommended Action": "Review search terms/placements and lead quality filters; propose budget cut or pause via Change Log (requires human approval).",
+    "Status": "Logged",
+    "Created At": "2026-12-11T12:07:24+00:00"
+  },
+  {
+    "Campaign": "Google Performance Max",
+    "Date": "2026-11-28",
+    "Alert Type": "High Cost Per Valid Lead (> ₹1,200)",
+    "Severity": "High",
+    "Supporting Metrics": "Spend: ₹3,963 | Valid CRM Leads: 1 | CPVL: ₹3,963.00 | Platform Leads: 20 | CRM Total: 7",
+    "Explanation": "Daily cost per valid CRM lead reached ₹3,963.00 on 2026-11-28, exceeding the ₹1,200 alert threshold (and 50%+ above the ₹800 client goal). Platform reported 20 leads, but only 1 of 7 CRM enquiries were Valid.",
+    "Recommended Action": "Review search terms/placements and lead quality filters; propose budget cut or pause via Change Log (requires human approval).",
+    "Status": "Logged",
+    "Created At": "2026-12-11T12:07:24+00:00"
+  },
+  {
+    "Campaign": "Google Performance Max",
+    "Date": "2026-11-29",
+    "Alert Type": "High Cost Per Valid Lead (> ₹1,200)",
+    "Severity": "High",
+    "Supporting Metrics": "Spend: ₹3,973 | Valid CRM Leads: 2 | CPVL: ₹1,986.50 | Platform Leads: 21 | CRM Total: 9",
+    "Explanation": "Daily cost per valid CRM lead reached ₹1,986.50 on 2026-11-29, exceeding the ₹1,200 alert threshold (and 50%+ above the ₹800 client goal). Platform reported 21 leads, but only 2 of 9 CRM enquiries were Valid.",
+    "Recommended Action": "Review search terms/placements and lead quality filters; propose budget cut or pause via Change Log (requires human approval).",
+    "Status": "Logged",
+    "Created At": "2026-12-11T12:07:24+00:00"
+  }
+]

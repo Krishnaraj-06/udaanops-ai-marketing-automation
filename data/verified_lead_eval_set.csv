@@ -1,0 +1,41 @@
+Lead ID,Date,Time,Source,Name,Phone,Email,City,Course Interested,Message,Expected Label,Expected Interest,Notes
+E001,2026-11-16,09:00,Google Search – Brand,Nikhil Deshmukh,+91 98230 11223,nikhil@example.com,Pune,MBA,Admission process kya hai?,Valid,Hot,Valid Hot Hinglish apply intent
+E002,2026-11-16,09:15,Meta Lead Form,Sneha Kulkarni,+91-9765432109,sneha@example.com,Mumbai,PGDM,Can I pay fees in instalments?,Valid,Hot,Valid Hot payment intent (must beat fees Warm)
+E003,2026-11-16,09:30,Google Search – MBA Admissions,Pranav Joshi,8805512345,pranav@example.com,Pune,Executive MBA,Please call after 6 pm,Valid,Hot,Valid Hot callback request
+E004,2026-11-16,09:45,Google Search – Brand,Kalyani Patwardhan,7722099881,kalyani@example.com,Nashik,MBA,I want to visit the campus,Valid,Hot,Valid Hot campus visit
+E005,2026-11-16,10:00,Meta Lead Form,Rohan Shinde,6011223344,rohan@example.com,Satara,PGDM,"Already filled form, no call yet",Valid,Hot,Valid Hot follow-up call
+E006,2026-11-16,10:15,Google Search – MBA Admissions,Meera Nair,+919822112233,meera@example.com,Pune,MBA,What is the fee structure?,Valid,Warm,Valid Warm fees
+E007,2026-11-16,10:30,Google Search – Brand,Tanmay Gokhale,9158812345,tanmay@example.com,Mumbai,PGDM,Please share placement details,Valid,Warm,Valid Warm placements
+E008,2026-11-16,10:45,Meta Lead Form,Aishwarya Rao,7028811223,aish@example.com,Hyderabad,MBA,Is MAH-CET score required?,Valid,Warm,Valid Warm eligibility
+E009,2026-11-16,11:00,Google Search – MBA Admissions,Siddhant Kale,8600112233,sid@example.com,Pune,MBA,Is any scholarship available?,Valid,Warm,Valid Warm scholarships
+E010,2026-11-16,11:15,Google Performance Max,Komal Jadhav,9422011223,komal@example.com,Nagpur,PGDM,Do you have hostel facility?,Valid,Warm,Valid Warm hostel
+E011,2026-11-16,11:30,Google Search – Brand,Vikram Bhat,9922011223,vikram@example.com,Pune,Executive MBA,Weekend batches for Executive MBA?,Valid,Warm,Valid Warm batches
+E012,2026-11-16,11:45,Meta Lead Form,Pooja Sawant,8411011223,pooja@example.com,Thane,MBA,Which specialisations do you offer?,Valid,Warm,Valid Warm specialisations
+E013,2026-11-16,12:00,Meta Lead Form,Arjun Chavan,7350011223,arjun@example.com,Pune,PGDM,,Valid,Cold,Valid Cold missing message
+E014,2026-11-16,12:15,Google Search – Brand,Divya Menon,9881122334,divya@example.com,Bengaluru,MBA,Just browsing options for next year,Valid,Cold,Valid Cold generic non-intent message
+E015,2026-11-16,12:30,Google Performance Max,Fake Lead,+91 99999 99999,fake1@example.com,Pune,MBA,Please call,Junk,,Dummy 9999999999
+E016,2026-11-16,12:45,Google Performance Max,Abhishek Mane,8888888888,abhi@example.com,Mumbai,Executive MBA,I want to visit the campus,Junk,,Dummy 8888888888
+E017,2026-11-16,13:00,Google Search – MBA Admissions,Aniket Gokhale,9876543210,aniket@example.com,Pune,MBA,Is MAH-CET score required?,Junk,,Dummy descending 9876543210
+E018,2026-11-16,13:15,Meta Lead Form,Harsh Sharma,12345 67890,harsh@example.com,Pune,MBA,What is the fee structure?,Junk,,Invalid prefix 1
+E019,2026-11-16,13:30,Google Performance Max,Sahil Nair,5551234567,sahil@example.com,Pune,MBA,Please call,Junk,,Invalid prefix 5
+E020,2026-11-16,13:45,Meta Lead Form,Sakshi Mane,98765,sakshi@example.com,Pune,MBA,I want to visit the campus,Junk,,Too short phone
+E021,2026-11-16,14:00,Google Search – Brand,Chinmay Deshpande,0000000000,chinmay@example.com,Pune,PGDM,,Junk,,All zeroes phone
+E022,2026-11-16,14:15,Meta Lead Form,test,9811223344,,Pune,PGDM,test,Junk,,Test name and test message
+E023,2026-11-16,14:30,Google Performance Max,asdf,9811223345,,Mumbai,MBA,,Junk,,Gibberish name asdf
+E024,2026-11-16,14:45,Meta Lead Form,abc abc,9811223346,,Pune,Executive MBA,,Junk,,Gibberish name abc abc
+E025,2026-11-16,15:00,Google Performance Max,qwerty,9811223347,,Pune,MBA,asdf,Junk,,Gibberish name qwerty + msg asdf
+E026,2026-11-16,15:15,Google Performance Max,Test Lead,+91-9811223348,,Pune,PGDM,,Junk,,Test Lead name
+E027,2026-11-16,15:30,Meta Lead Form,Ananya More,9811223349,ananya@example.com,Pune,Other,Is there any part time job?,Junk,,Unrelated course Other + job
+E028,2026-11-16,15:45,Google Performance Max,Rutuja Pandey,9811223350,rutuja@example.com,Pune,Other,Do you sell second hand laptops?,Junk,,Unrelated laptops
+E029,2026-11-16,16:00,Google Performance Max,Gauri Kadam,9811223351,gauri@example.com,Pune,Other,We offer SEO services for colleges,Junk,,Unrelated SEO spam
+E030,2026-11-16,16:15,Meta Lead Form,Siddharth More,9811223352,sidm@example.com,Pune,Other,Want admission for 11th commerce,Junk,,Unrelated 11th commerce
+E031,2026-11-17,09:00,Meta Lead Form,Nikhil Deshmukh,9823011223,nikhil@example.com,Pune,MBA,Please call,Duplicate,,Cross-source duplicate of E001
+E032,2026-11-17,09:15,Google Performance Max,Sneha K,+91 97654 32109,sneha@example.com,Mumbai,PGDM,What is the fee structure?,Duplicate,,Formatted duplicate of E002
+E033,2026-11-17,09:30,Google Search – Brand,Pranav Joshi,+91-8805512345,pranav@example.com,Pune,Executive MBA,,Duplicate,,Cross-source duplicate of E003
+E034,2026-11-17,09:45,Google Performance Max,Repeat Dummy,9999999999,dummy@example.com,Pune,MBA,,Junk,,Repeated dummy phone must stay Junk not Duplicate
+E035,2026-11-17,10:00,Google Search – Brand,Omkar,9812345601,omkar@example.com,Pune,MBA,Can someone guide me on admission steps?,Valid,Hot,Subtle Hot phrasing (admission steps / guide)
+E036,2026-11-17,10:15,Meta Lead Form,Aditi,9812345602,aditi@example.com,Mumbai,PGDM,Looking for course syllabus and brochure,Valid,Warm,Subtle Warm phrasing (syllabus/brochure)
+E037,2026-11-17,10:30,Google Search – MBA Admissions,Rahul,9812345603,rahul@example.com,Pune,MBA,Need B.Tech admission details for my brother,Junk,,Unrelated degree in message despite MBA dropdown
+E038,2026-11-17,10:45,Google Search – Brand,Riya Deshpande,9812345604,riya@example.com,Pune,MBA,How much is the annual tuition?,Valid,Warm,Subtle Warm phrasing (tuition = fees)
+E039,2026-11-17,11:00,Meta Lead Form,Karan Kapoor,9812345605,karan@example.com,Indore,PGDM,Ready to book seat this week,Valid,Hot,Subtle Hot phrasing (book seat)
+E040,2026-11-17,11:15,Google Search – MBA Admissions,Sonal Patil,9812345606,sonal@example.com,Pune,Executive MBA,Where can I submit my documents?,Valid,Hot,Subtle Hot phrasing (submit documents = apply)

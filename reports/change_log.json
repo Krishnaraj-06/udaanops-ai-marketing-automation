@@ -1,0 +1,50 @@
+[
+  {
+    "Change ID": "CHG-001",
+    "Timestamp": "2026-12-11T12:07:24+00:00",
+    "Campaign": "Google Search – Brand",
+    "Proposed Change": "Daily Budget +33.3% (₹1,500 -> ₹2,000); Max CPC unchanged at ₹25 (0%)",
+    "Supporting Evidence": "Spend: ₹20,829 (99.2% budget util) | CTR: 11.87% | Platform Leads: 101 | Valid CRM Leads: 102 (7.29/day) | Valid Conv Rate: 10.76% | CPVL: ₹204.21 | Max CPC: ₹25 | Search Impr. Share: 60.2% | Lost to Budget: 35.0%",
+    "Reasoning": "Best-performing campaign with 102 Valid CRM leads at ₹204.21 CPVL (74.5% below the ₹800 ceiling) and 11.87% CTR, yet losing 35.0% search impression share due to budget cap. Reallocating +₹500/day captures unmet high-intent brand demand without raising Max CPC.",
+    "Approval Required": "Yes",
+    "Approval Status": "Approved",
+    "Reviewer": "Marketing Lead",
+    "Execution Status": "Simulated - Human Approved (Not Pushed to Ad Platform)"
+  },
+  {
+    "Change ID": "CHG-002",
+    "Timestamp": "2026-12-11T12:07:24+00:00",
+    "Campaign": "Meta Lead Form",
+    "Proposed Change": "Daily Budget unchanged at ₹3,000 (0%); recommend new creatives & higher-intent form questions (AI does not edit creatives)",
+    "Supporting Evidence": "Spend: ₹41,777 (99.5% budget util) | CTR: 1.14% | Platform Leads: 135 | Valid CRM Leads: 96 (6.86/day) | Valid Conv Rate: 1.58% | CPVL: ₹435.18 | Frequency: 1.38 -> 3.77 | Daily Leads: 14 -> 5",
+    "Reasoning": "Delivers 96 Valid CRM leads at ₹435.18 CPVL (well below ₹800), but frequency climbed from 1.38 (Nov 16) to 3.77 (Nov 29) while daily leads fell from 14 to 5. Because AI cannot modify ad creatives, human marketing should refresh ad sets and add qualifying form questions while holding ₹3,000/day.",
+    "Approval Required": "Yes",
+    "Approval Status": "Approved",
+    "Reviewer": "Marketing Lead",
+    "Execution Status": "Simulated - Human Approved (Not Pushed to Ad Platform)"
+  },
+  {
+    "Change ID": "CHG-003",
+    "Timestamp": "2026-12-11T12:07:24+00:00",
+    "Campaign": "Google Search – MBA Admissions",
+    "Proposed Change": "Target CPA +5.0% (₹400 -> ₹420); Daily Budget unchanged at ₹5,000",
+    "Supporting Evidence": "Spend: ₹45,200 (64.6% budget util) | CTR: 3.17% | Platform Leads: 75 | Valid CRM Leads: 69 (4.93/day) | Valid Conv Rate: 4.74% | CPVL: ₹655.07 | Target CPA shifted ₹600 -> ₹400 | Lost to Rank: 45.0% -> 81.6% | Week-2 Budget Util: 35.7%",
+    "Reasoning": "Campaign achieves ₹655.07 CPVL (below ₹800 limit), but reducing Target CPA from ₹600 to ₹400 on Nov 23 raised Impr. Share Lost to Rank from 45.0% to 81.6% and cut budget utilisation to 35.7%. A +5.0% Target CPA lift to ₹420 begins recovering lost high-intent MBA volume within the 5% auto-approval guardrail.",
+    "Approval Required": "No",
+    "Approval Status": "Approved",
+    "Reviewer": "Agency Policy (<=5% Auto-Approval)",
+    "Execution Status": "Simulated - Auto-Approved (<=5% Rule)"
+  },
+  {
+    "Change ID": "CHG-004",
+    "Timestamp": "2026-12-11T12:07:24+00:00",
+    "Campaign": "Google Performance Max",
+    "Proposed Change": "Daily Budget -50.0% (₹4,000 -> ₹2,000); pause/exclude non-MBA placements after audit",
+    "Supporting Evidence": "Spend: ₹57,116 (102.0% budget util) | CTR: 1.16% | Platform Leads: 274 | Valid CRM Leads: 37 (2.64/day) | Valid Conv Rate: 0.98% | CPVL: ₹1,543.68 | Junk Rate: 57.9% (66/114 CRM) | Platform vs Valid Gap: 274 vs 37",
+    "Reasoning": "Worst-performing campaign: despite reporting 274 platform leads (₹208.45/lead), CRM recorded only 37 Valid leads (66 Junk, 11 Duplicate), resulting in ₹1,543.68 CPVL (93% above the ₹800 goal and above the ₹1,200 alert limit) plus a 140.3% overspend on Nov 20. Halving daily budget to ₹2,000 stops waste pending conversion tag & placement cleanup.",
+    "Approval Required": "Yes",
+    "Approval Status": "Rejected",
+    "Reviewer": "Marketing Lead",
+    "Execution Status": "Rejected - Not Applied"
+  }
+]

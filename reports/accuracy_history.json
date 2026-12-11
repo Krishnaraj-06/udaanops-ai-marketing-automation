@@ -1,0 +1,896 @@
+[
+  {
+    "timestamp": "2026-12-11T12:07:32+00:00",
+    "agent_version": "v2.0-phase2",
+    "ai_mode": "deterministic_fallback",
+    "eval_dataset": "verified_lead_eval_set.csv",
+    "label_metrics": {
+      "total_evaluated": 40,
+      "correct": 39,
+      "accuracy": 0.975,
+      "macro_precision": 0.9833,
+      "macro_recall": 0.9815,
+      "macro_f1": 0.9819,
+      "per_class": {
+        "Valid": {
+          "precision": 0.95,
+          "recall": 1.0,
+          "f1_score": 0.9744,
+          "support": 19
+        },
+        "Junk": {
+          "precision": 1.0,
+          "recall": 0.9444,
+          "f1_score": 0.9714,
+          "support": 18
+        },
+        "Duplicate": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 3
+        }
+      }
+    },
+    "interest_metrics": {
+      "total_evaluated": 19,
+      "correct": 14,
+      "accuracy": 0.7368,
+      "macro_precision": 0.7619,
+      "macro_recall": 0.8009,
+      "macro_f1": 0.6962,
+      "per_class": {
+        "Hot": {
+          "precision": 1.0,
+          "recall": 0.625,
+          "f1_score": 0.7692,
+          "support": 8
+        },
+        "Warm": {
+          "precision": 1.0,
+          "recall": 0.7778,
+          "f1_score": 0.875,
+          "support": 9
+        },
+        "Cold": {
+          "precision": 0.2857,
+          "recall": 1.0,
+          "f1_score": 0.4444,
+          "support": 2
+        }
+      }
+    },
+    "mismatch_count": 6
+  },
+  {
+    "timestamp": "2026-12-11T12:08:22+00:00",
+    "agent_version": "v2.0-phase2",
+    "ai_mode": "deterministic_fallback",
+    "eval_dataset": "verified_lead_eval_set.csv",
+    "label_metrics": {
+      "total_evaluated": 40,
+      "correct": 39,
+      "accuracy": 0.975,
+      "macro_precision": 0.9833,
+      "macro_recall": 0.9815,
+      "macro_f1": 0.9819,
+      "per_class": {
+        "Valid": {
+          "precision": 0.95,
+          "recall": 1.0,
+          "f1_score": 0.9744,
+          "support": 19
+        },
+        "Junk": {
+          "precision": 1.0,
+          "recall": 0.9444,
+          "f1_score": 0.9714,
+          "support": 18
+        },
+        "Duplicate": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 3
+        }
+      }
+    },
+    "interest_metrics": {
+      "total_evaluated": 19,
+      "correct": 14,
+      "accuracy": 0.7368,
+      "macro_precision": 0.7619,
+      "macro_recall": 0.8009,
+      "macro_f1": 0.6962,
+      "per_class": {
+        "Hot": {
+          "precision": 1.0,
+          "recall": 0.625,
+          "f1_score": 0.7692,
+          "support": 8
+        },
+        "Warm": {
+          "precision": 1.0,
+          "recall": 0.7778,
+          "f1_score": 0.875,
+          "support": 9
+        },
+        "Cold": {
+          "precision": 0.2857,
+          "recall": 1.0,
+          "f1_score": 0.4444,
+          "support": 2
+        }
+      }
+    },
+    "mismatch_count": 6
+  },
+  {
+    "timestamp": "2026-12-11T12:15:54+00:00",
+    "agent_version": "v2.0-phase2",
+    "ai_mode": "deterministic_fallback",
+    "eval_dataset": "verified_lead_eval_set.csv",
+    "label_metrics": {
+      "total_evaluated": 40,
+      "correct": 39,
+      "accuracy": 0.975,
+      "macro_precision": 0.9833,
+      "macro_recall": 0.9815,
+      "macro_f1": 0.9819,
+      "per_class": {
+        "Valid": {
+          "precision": 0.95,
+          "recall": 1.0,
+          "f1_score": 0.9744,
+          "support": 19
+        },
+        "Junk": {
+          "precision": 1.0,
+          "recall": 0.9444,
+          "f1_score": 0.9714,
+          "support": 18
+        },
+        "Duplicate": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 3
+        }
+      }
+    },
+    "interest_metrics": {
+      "total_evaluated": 19,
+      "correct": 14,
+      "accuracy": 0.7368,
+      "macro_precision": 0.7619,
+      "macro_recall": 0.8009,
+      "macro_f1": 0.6962,
+      "per_class": {
+        "Hot": {
+          "precision": 1.0,
+          "recall": 0.625,
+          "f1_score": 0.7692,
+          "support": 8
+        },
+        "Warm": {
+          "precision": 1.0,
+          "recall": 0.7778,
+          "f1_score": 0.875,
+          "support": 9
+        },
+        "Cold": {
+          "precision": 0.2857,
+          "recall": 1.0,
+          "f1_score": 0.4444,
+          "support": 2
+        }
+      }
+    },
+    "mismatch_count": 6
+  },
+  {
+    "timestamp": "2026-12-11T12:36:06+00:00",
+    "agent_version": "v2.0-phase2",
+    "ai_mode": "deterministic_fallback",
+    "eval_dataset": "verified_lead_eval_set.csv",
+    "label_metrics": {
+      "total_evaluated": 40,
+      "correct": 39,
+      "accuracy": 0.975,
+      "macro_precision": 0.9833,
+      "macro_recall": 0.9815,
+      "macro_f1": 0.9819,
+      "per_class": {
+        "Valid": {
+          "precision": 0.95,
+          "recall": 1.0,
+          "f1_score": 0.9744,
+          "support": 19
+        },
+        "Junk": {
+          "precision": 1.0,
+          "recall": 0.9444,
+          "f1_score": 0.9714,
+          "support": 18
+        },
+        "Duplicate": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 3
+        }
+      }
+    },
+    "interest_metrics": {
+      "total_evaluated": 19,
+      "correct": 14,
+      "accuracy": 0.7368,
+      "macro_precision": 0.7619,
+      "macro_recall": 0.8009,
+      "macro_f1": 0.6962,
+      "per_class": {
+        "Hot": {
+          "precision": 1.0,
+          "recall": 0.625,
+          "f1_score": 0.7692,
+          "support": 8
+        },
+        "Warm": {
+          "precision": 1.0,
+          "recall": 0.7778,
+          "f1_score": 0.875,
+          "support": 9
+        },
+        "Cold": {
+          "precision": 0.2857,
+          "recall": 1.0,
+          "f1_score": 0.4444,
+          "support": 2
+        }
+      }
+    },
+    "mismatch_count": 6
+  },
+  {
+    "timestamp": "2026-12-11T12:38:15+00:00",
+    "agent_version": "v2.0-phase2",
+    "ai_mode": "deterministic_fallback",
+    "eval_dataset": "verified_lead_eval_set.csv",
+    "label_metrics": {
+      "total_evaluated": 40,
+      "correct": 39,
+      "accuracy": 0.975,
+      "macro_precision": 0.9833,
+      "macro_recall": 0.9815,
+      "macro_f1": 0.9819,
+      "per_class": {
+        "Valid": {
+          "precision": 0.95,
+          "recall": 1.0,
+          "f1_score": 0.9744,
+          "support": 19
+        },
+        "Junk": {
+          "precision": 1.0,
+          "recall": 0.9444,
+          "f1_score": 0.9714,
+          "support": 18
+        },
+        "Duplicate": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 3
+        }
+      }
+    },
+    "interest_metrics": {
+      "total_evaluated": 19,
+      "correct": 14,
+      "accuracy": 0.7368,
+      "macro_precision": 0.7619,
+      "macro_recall": 0.8009,
+      "macro_f1": 0.6962,
+      "per_class": {
+        "Hot": {
+          "precision": 1.0,
+          "recall": 0.625,
+          "f1_score": 0.7692,
+          "support": 8
+        },
+        "Warm": {
+          "precision": 1.0,
+          "recall": 0.7778,
+          "f1_score": 0.875,
+          "support": 9
+        },
+        "Cold": {
+          "precision": 0.2857,
+          "recall": 1.0,
+          "f1_score": 0.4444,
+          "support": 2
+        }
+      }
+    },
+    "mismatch_count": 6
+  },
+  {
+    "timestamp": "2026-12-11T12:39:13+00:00",
+    "agent_version": "v2.0-phase2",
+    "ai_mode": "deterministic_fallback",
+    "eval_dataset": "verified_lead_eval_set.csv",
+    "label_metrics": {
+      "total_evaluated": 40,
+      "correct": 39,
+      "accuracy": 0.975,
+      "macro_precision": 0.9833,
+      "macro_recall": 0.9815,
+      "macro_f1": 0.9819,
+      "per_class": {
+        "Valid": {
+          "precision": 0.95,
+          "recall": 1.0,
+          "f1_score": 0.9744,
+          "support": 19
+        },
+        "Junk": {
+          "precision": 1.0,
+          "recall": 0.9444,
+          "f1_score": 0.9714,
+          "support": 18
+        },
+        "Duplicate": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 3
+        }
+      }
+    },
+    "interest_metrics": {
+      "total_evaluated": 19,
+      "correct": 14,
+      "accuracy": 0.7368,
+      "macro_precision": 0.7619,
+      "macro_recall": 0.8009,
+      "macro_f1": 0.6962,
+      "per_class": {
+        "Hot": {
+          "precision": 1.0,
+          "recall": 0.625,
+          "f1_score": 0.7692,
+          "support": 8
+        },
+        "Warm": {
+          "precision": 1.0,
+          "recall": 0.7778,
+          "f1_score": 0.875,
+          "support": 9
+        },
+        "Cold": {
+          "precision": 0.2857,
+          "recall": 1.0,
+          "f1_score": 0.4444,
+          "support": 2
+        }
+      }
+    },
+    "mismatch_count": 6
+  },
+  {
+    "timestamp": "2026-12-11T12:47:25+00:00",
+    "agent_version": "v2.0-phase2",
+    "ai_mode": "gemini",
+    "eval_dataset": "verified_lead_eval_set.csv",
+    "label_metrics": {
+      "total_evaluated": 40,
+      "correct": 39,
+      "accuracy": 0.975,
+      "macro_precision": 0.9833,
+      "macro_recall": 0.9815,
+      "macro_f1": 0.9819,
+      "per_class": {
+        "Valid": {
+          "precision": 0.95,
+          "recall": 1.0,
+          "f1_score": 0.9744,
+          "support": 19
+        },
+        "Junk": {
+          "precision": 1.0,
+          "recall": 0.9444,
+          "f1_score": 0.9714,
+          "support": 18
+        },
+        "Duplicate": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 3
+        }
+      }
+    },
+    "interest_metrics": {
+      "total_evaluated": 19,
+      "correct": 14,
+      "accuracy": 0.7368,
+      "macro_precision": 0.7619,
+      "macro_recall": 0.8009,
+      "macro_f1": 0.6962,
+      "per_class": {
+        "Hot": {
+          "precision": 1.0,
+          "recall": 0.625,
+          "f1_score": 0.7692,
+          "support": 8
+        },
+        "Warm": {
+          "precision": 1.0,
+          "recall": 0.7778,
+          "f1_score": 0.875,
+          "support": 9
+        },
+        "Cold": {
+          "precision": 0.2857,
+          "recall": 1.0,
+          "f1_score": 0.4444,
+          "support": 2
+        }
+      }
+    },
+    "mismatch_count": 6
+  },
+  {
+    "timestamp": "2026-12-11T12:50:29+00:00",
+    "agent_version": "v2.0-phase2",
+    "ai_mode": "gemini",
+    "eval_dataset": "verified_lead_eval_set.csv",
+    "label_metrics": {
+      "total_evaluated": 40,
+      "correct": 39,
+      "accuracy": 0.975,
+      "macro_precision": 0.9833,
+      "macro_recall": 0.9815,
+      "macro_f1": 0.9819,
+      "per_class": {
+        "Valid": {
+          "precision": 0.95,
+          "recall": 1.0,
+          "f1_score": 0.9744,
+          "support": 19
+        },
+        "Junk": {
+          "precision": 1.0,
+          "recall": 0.9444,
+          "f1_score": 0.9714,
+          "support": 18
+        },
+        "Duplicate": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 3
+        }
+      }
+    },
+    "interest_metrics": {
+      "total_evaluated": 19,
+      "correct": 14,
+      "accuracy": 0.7368,
+      "macro_precision": 0.7619,
+      "macro_recall": 0.8009,
+      "macro_f1": 0.6962,
+      "per_class": {
+        "Hot": {
+          "precision": 1.0,
+          "recall": 0.625,
+          "f1_score": 0.7692,
+          "support": 8
+        },
+        "Warm": {
+          "precision": 1.0,
+          "recall": 0.7778,
+          "f1_score": 0.875,
+          "support": 9
+        },
+        "Cold": {
+          "precision": 0.2857,
+          "recall": 1.0,
+          "f1_score": 0.4444,
+          "support": 2
+        }
+      }
+    },
+    "mismatch_count": 6
+  },
+  {
+    "timestamp": "2026-12-11T13:13:58+00:00",
+    "agent_version": "v2.0-phase2",
+    "ai_mode": "gemini",
+    "dataset_type": "benchmark",
+    "eval_dataset": "verified_lead_eval_set.csv",
+    "note": "Tracks deterministic/prompt rule iteration accuracy; Gemini model is not retrained.",
+    "label_metrics": {
+      "total_evaluated": 40,
+      "correct": 39,
+      "accuracy": 0.975,
+      "macro_precision": 0.9833,
+      "macro_recall": 0.9815,
+      "macro_f1": 0.9819,
+      "per_class": {
+        "Valid": {
+          "precision": 0.95,
+          "recall": 1.0,
+          "f1_score": 0.9744,
+          "support": 19
+        },
+        "Junk": {
+          "precision": 1.0,
+          "recall": 0.9444,
+          "f1_score": 0.9714,
+          "support": 18
+        },
+        "Duplicate": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 3
+        }
+      }
+    },
+    "interest_metrics": {
+      "total_evaluated": 19,
+      "correct": 14,
+      "accuracy": 0.7368,
+      "macro_precision": 0.7619,
+      "macro_recall": 0.8009,
+      "macro_f1": 0.6962,
+      "per_class": {
+        "Hot": {
+          "precision": 1.0,
+          "recall": 0.625,
+          "f1_score": 0.7692,
+          "support": 8
+        },
+        "Warm": {
+          "precision": 1.0,
+          "recall": 0.7778,
+          "f1_score": 0.875,
+          "support": 9
+        },
+        "Cold": {
+          "precision": 0.2857,
+          "recall": 1.0,
+          "f1_score": 0.4444,
+          "support": 2
+        }
+      }
+    },
+    "mismatch_count": 6
+  },
+  {
+    "timestamp": "2026-12-11T13:20:10+00:00",
+    "agent_version": "v2.0-phase2",
+    "ai_mode": "gemini",
+    "dataset_type": "benchmark",
+    "eval_dataset": "verified_lead_eval_set.csv",
+    "note": "Tracks deterministic/prompt rule iteration accuracy; Gemini model is not retrained.",
+    "label_metrics": {
+      "total_evaluated": 40,
+      "correct": 39,
+      "accuracy": 0.975,
+      "macro_precision": 0.9833,
+      "macro_recall": 0.9815,
+      "macro_f1": 0.9819,
+      "per_class": {
+        "Valid": {
+          "precision": 0.95,
+          "recall": 1.0,
+          "f1_score": 0.9744,
+          "support": 19
+        },
+        "Junk": {
+          "precision": 1.0,
+          "recall": 0.9444,
+          "f1_score": 0.9714,
+          "support": 18
+        },
+        "Duplicate": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 3
+        }
+      }
+    },
+    "interest_metrics": {
+      "total_evaluated": 19,
+      "correct": 14,
+      "accuracy": 0.7368,
+      "macro_precision": 0.7619,
+      "macro_recall": 0.8009,
+      "macro_f1": 0.6962,
+      "per_class": {
+        "Hot": {
+          "precision": 1.0,
+          "recall": 0.625,
+          "f1_score": 0.7692,
+          "support": 8
+        },
+        "Warm": {
+          "precision": 1.0,
+          "recall": 0.7778,
+          "f1_score": 0.875,
+          "support": 9
+        },
+        "Cold": {
+          "precision": 0.2857,
+          "recall": 1.0,
+          "f1_score": 0.4444,
+          "support": 2
+        }
+      }
+    },
+    "mismatch_count": 6
+  },
+  {
+    "timestamp": "2026-12-11T14:49:38+00:00",
+    "agent_version": "v2.0-phase2",
+    "ai_mode": "gemini",
+    "dataset_type": "benchmark",
+    "eval_dataset": "verified_lead_eval_set.csv",
+    "note": "Tracks deterministic/prompt rule iteration accuracy; Gemini model is not retrained.",
+    "label_metrics": {
+      "total_evaluated": 40,
+      "correct": 39,
+      "accuracy": 0.975,
+      "macro_precision": 0.9833,
+      "macro_recall": 0.9815,
+      "macro_f1": 0.9819,
+      "per_class": {
+        "Valid": {
+          "precision": 0.95,
+          "recall": 1.0,
+          "f1_score": 0.9744,
+          "support": 19
+        },
+        "Junk": {
+          "precision": 1.0,
+          "recall": 0.9444,
+          "f1_score": 0.9714,
+          "support": 18
+        },
+        "Duplicate": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 3
+        }
+      }
+    },
+    "interest_metrics": {
+      "total_evaluated": 19,
+      "correct": 14,
+      "accuracy": 0.7368,
+      "macro_precision": 0.7619,
+      "macro_recall": 0.8009,
+      "macro_f1": 0.6962,
+      "per_class": {
+        "Hot": {
+          "precision": 1.0,
+          "recall": 0.625,
+          "f1_score": 0.7692,
+          "support": 8
+        },
+        "Warm": {
+          "precision": 1.0,
+          "recall": 0.7778,
+          "f1_score": 0.875,
+          "support": 9
+        },
+        "Cold": {
+          "precision": 0.2857,
+          "recall": 1.0,
+          "f1_score": 0.4444,
+          "support": 2
+        }
+      }
+    },
+    "mismatch_count": 6
+  },
+  {
+    "timestamp": "2026-12-11T14:50:49+00:00",
+    "agent_version": "v2.0-phase2",
+    "ai_mode": "gemini",
+    "dataset_type": "benchmark",
+    "eval_dataset": "verified_lead_eval_set.csv",
+    "note": "Tracks deterministic/prompt rule iteration accuracy; Gemini model is not retrained.",
+    "label_metrics": {
+      "total_evaluated": 40,
+      "correct": 39,
+      "accuracy": 0.975,
+      "macro_precision": 0.9833,
+      "macro_recall": 0.9815,
+      "macro_f1": 0.9819,
+      "per_class": {
+        "Valid": {
+          "precision": 0.95,
+          "recall": 1.0,
+          "f1_score": 0.9744,
+          "support": 19
+        },
+        "Junk": {
+          "precision": 1.0,
+          "recall": 0.9444,
+          "f1_score": 0.9714,
+          "support": 18
+        },
+        "Duplicate": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 3
+        }
+      }
+    },
+    "interest_metrics": {
+      "total_evaluated": 19,
+      "correct": 14,
+      "accuracy": 0.7368,
+      "macro_precision": 0.7619,
+      "macro_recall": 0.8009,
+      "macro_f1": 0.6962,
+      "per_class": {
+        "Hot": {
+          "precision": 1.0,
+          "recall": 0.625,
+          "f1_score": 0.7692,
+          "support": 8
+        },
+        "Warm": {
+          "precision": 1.0,
+          "recall": 0.7778,
+          "f1_score": 0.875,
+          "support": 9
+        },
+        "Cold": {
+          "precision": 0.2857,
+          "recall": 1.0,
+          "f1_score": 0.4444,
+          "support": 2
+        }
+      }
+    },
+    "mismatch_count": 6
+  },
+  {
+    "timestamp": "2026-12-11T14:55:33+00:00",
+    "agent_version": "v2.0-phase2",
+    "ai_mode": "gemini",
+    "dataset_type": "benchmark",
+    "eval_dataset": "verified_lead_eval_set.csv",
+    "note": "Tracks deterministic/prompt rule iteration accuracy; Gemini model is not retrained.",
+    "label_metrics": {
+      "total_evaluated": 40,
+      "correct": 39,
+      "accuracy": 0.975,
+      "macro_precision": 0.9833,
+      "macro_recall": 0.9815,
+      "macro_f1": 0.9819,
+      "per_class": {
+        "Valid": {
+          "precision": 0.95,
+          "recall": 1.0,
+          "f1_score": 0.9744,
+          "support": 19
+        },
+        "Junk": {
+          "precision": 1.0,
+          "recall": 0.9444,
+          "f1_score": 0.9714,
+          "support": 18
+        },
+        "Duplicate": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 3
+        }
+      }
+    },
+    "interest_metrics": {
+      "total_evaluated": 19,
+      "correct": 14,
+      "accuracy": 0.7368,
+      "macro_precision": 0.7619,
+      "macro_recall": 0.8009,
+      "macro_f1": 0.6962,
+      "per_class": {
+        "Hot": {
+          "precision": 1.0,
+          "recall": 0.625,
+          "f1_score": 0.7692,
+          "support": 8
+        },
+        "Warm": {
+          "precision": 1.0,
+          "recall": 0.7778,
+          "f1_score": 0.875,
+          "support": 9
+        },
+        "Cold": {
+          "precision": 0.2857,
+          "recall": 1.0,
+          "f1_score": 0.4444,
+          "support": 2
+        }
+      }
+    },
+    "mismatch_count": 6
+  },
+  {
+    "timestamp": "2026-12-11T17:42:59+00:00",
+    "agent_version": "v2.0-phase2",
+    "ai_mode": "gemini",
+    "dataset_type": "benchmark",
+    "eval_dataset": "verified_lead_eval_set.csv",
+    "note": "Tracks deterministic/prompt rule iteration accuracy; Gemini model is not retrained.",
+    "label_metrics": {
+      "total_evaluated": 40,
+      "correct": 39,
+      "accuracy": 0.975,
+      "macro_precision": 0.9833,
+      "macro_recall": 0.9815,
+      "macro_f1": 0.9819,
+      "per_class": {
+        "Valid": {
+          "precision": 0.95,
+          "recall": 1.0,
+          "f1_score": 0.9744,
+          "support": 19
+        },
+        "Junk": {
+          "precision": 1.0,
+          "recall": 0.9444,
+          "f1_score": 0.9714,
+          "support": 18
+        },
+        "Duplicate": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 3
+        }
+      }
+    },
+    "interest_metrics": {
+      "total_evaluated": 19,
+      "correct": 14,
+      "accuracy": 0.7368,
+      "macro_precision": 0.7619,
+      "macro_recall": 0.8009,
+      "macro_f1": 0.6962,
+      "per_class": {
+        "Hot": {
+          "precision": 1.0,
+          "recall": 0.625,
+          "f1_score": 0.7692,
+          "support": 8
+        },
+        "Warm": {
+          "precision": 1.0,
+          "recall": 0.7778,
+          "f1_score": 0.875,
+          "support": 9
+        },
+        "Cold": {
+          "precision": 0.2857,
+          "recall": 1.0,
+          "f1_score": 0.4444,
+          "support": 2
+        }
+      }
+    },
+    "mismatch_count": 6
+  }
+]
