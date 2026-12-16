@@ -35,11 +35,6 @@ def _extract_interaction_text(interaction: Any) -> str | None:
         if parts:
             return "\n".join(str(p) for p in parts).strip()
     return None
-    """Load a prompt template from the prompts directory."""
-    path = prompts_dir / prompt_filename
-    if not path.exists():
-        raise FileNotFoundError(f"Prompt template not found: {path}")
-    return path.read_text(encoding="utf-8").strip()
 
 
 def _extract_json_block(text: str) -> dict[str, Any]:
