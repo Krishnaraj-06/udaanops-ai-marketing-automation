@@ -18,33 +18,18 @@ Raw ad platforms reported **585 leads**, while the college CRM captured **436 en
 
 ## Architecture & Data Flow
 
-```text
-Nova Institute Campaign Data.xlsx
-   ├── Campaign Data (56 daily rows, 4 campaigns)
-   └── CRM Leads (436 enquiries)
-          │
-          ▼
-[1] data_loader.py & data_cleaner.py
-          │  (Schema checks, phone cleaning +91/spaces/hyphens, chronological sort)
-          ▼
-[2] lead_classifier.py  ──► accuracy_monitor.py (vs data/verified_lead_eval_set.csv)
-          │  (Strict order: Junk -> Duplicate -> Valid + Hot/Warm/Cold)
-          ▼
-[3] campaign_analyzer.py
-          │  (Spend, CTR, Platform vs Valid CRM Leads, CPVL, Budget Util)
-          ▼
-[4] Phase 2 Agent Orchestrator (orchestrator.py)
-          ├── bid_suggester.py (+ ai_engine.py) ──► change_log.py (Approve/Reject/Pending)
-          ├── alert_engine.py                    ──► reports/alert_history.json (Duplicate-safe)
-          └── whatsapp_updater.py                ──► reports/whatsapp_client_update.txt (<= 6 lines)
-          │
-          ▼
-[5] report_generator.py & sheets_integration.py
-          ├── reports/Nova_Institute_Performance_Report.xlsx (8 tabs, formulas, chart)
-          └── Google Sheets API Sync (Drive .xlsx upload or gspread, when configured)
-          │
-          ▼
-[6] app.py (Streamlit Executive Dashboard)
+```mermaid
+flowchart TD
+    XLSX["Nova Institute Campaign Data.xlsx<br/>(56 campaign rows + 436 CRM leads)"] --> Clean["data_loader.py & data_cleaner.py<br/>(Schema validation, phone normalization)"]
+    Clean --> Lead["lead_classifier.py<br/>(Junk -> Duplicate -> Valid + Hot/Warm/Cold)"]
+    Lead --> Acc["accuracy_monitor.py<br/>(vs verified_lead_eval_set.csv)"]
+    Lead --> Camp["campaign_analyzer.py<br/>(Spend, CTR, Valid Leads, CPVL)"]
+    Camp --> Orch["orchestrator.py (Phase 2 Agent)"]
+    Orch --> Bid["bid_suggester.py + ai_engine.py<br/>(<=5% auto, >5% HITL approval)"]
+    Orch --> Alert["alert_engine.py<br/>(Post-day duplicate-safe alerts)"]
+    Orch --> WA["whatsapp_updater.py<br/>(<=6-line client update)"]
+    Bid --> Rep["report_generator.py & sheets_integration.py<br/>(8-tab Excel + Google Sheets sync)"]
+    Rep --> UI["Streamlit Dashboard (app.py)"]
 ```
 
 ---
@@ -74,8 +59,8 @@ Nova Institute Campaign Data.xlsx
 ## Installation
 
 ```bash
-git clone <your-repo-url>
-cd UdaanOps
+git clone https://github.com/Krishnaraj-06/udaanops-ai-marketing-automation.git
+cd udaanops-ai-marketing-automation
 pip install -r requirements.txt
 ```
 
