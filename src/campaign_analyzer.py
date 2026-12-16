@@ -18,6 +18,17 @@ def _safe_div(numerator: float, denominator: float) -> float | None:
     return float(numerator) / float(denominator)
 
 
+def _safe_series_ratio(
+    numerator: pd.Series,
+    denominator: pd.Series,
+    scale: float = 1.0,
+    decimals: int = 2,
+) -> pd.Series:
+    num = pd.to_numeric(numerator, errors="coerce").astype("float64")
+    den = pd.to_numeric(denominator, errors="coerce").astype("float64").replace(0.0, float("nan"))
+    return ((num / den) * scale).round(decimals)
+
+
 def enrich_campaign_daily(
     campaign_df: pd.DataFrame, classified_crm_df: pd.DataFrame
 ) -> pd.DataFrame:
@@ -53,24 +64,12 @@ def enrich_campaign_daily(
         }
     )
 
-    enriched["CTR (%)"] = (
-        enriched["Clicks"] / enriched["Impressions"].replace(0, pd.NA) * 100
-    ).round(2)
-    enriched["Platform Conv. Rate (%)"] = (
-        enriched["Leads (platform)"] / enriched["Clicks"].replace(0, pd.NA) * 100
-    ).round(2)
-    enriched["Valid CRM Conv. Rate (%)"] = (
-        enriched["Valid CRM Leads"] / enriched["Clicks"].replace(0, pd.NA) * 100
-    ).round(2)
-    enriched["Cost Per Platform Lead (₹)"] = (
-        enriched["Cost (₹)"] / enriched["Leads (platform)"].replace(0, pd.NA)
-    ).round(2)
-    enriched["Cost Per Valid Lead (₹)"] = (
-        enriched["Cost (₹)"] / enriched["Valid CRM Leads"].replace(0, pd.NA)
-    ).round(2)
-    enriched["Daily Budget Utilisation (%)"] = (
-        enriched["Cost (₹)"] / enriched["Daily Budget (₹)"].replace(0, pd.NA) * 100
-    ).round(2)
+    enriched["CTR (%)"] = _safe_series_ratio(enriched["Clicks"], enriched["Impressions"], 100.0)
+    enriched["Platform Conv. Rate (%)"] = _safe_series_ratio(enriched["Leads (platform)"], enriched["Clicks"], 100.0)
+    enriched["Valid CRM Conv. Rate (%)"] = _safe_series_ratio(enriched["Valid CRM Leads"], enriched["Clicks"], 100.0)
+    enriched["Cost Per Platform Lead (₹)"] = _safe_series_ratio(enriched["Cost (₹)"], enriched["Leads (platform)"])
+    enriched["Cost Per Valid Lead (₹)"] = _safe_series_ratio(enriched["Cost (₹)"], enriched["Valid CRM Leads"])
+    enriched["Daily Budget Utilisation (%)"] = _safe_series_ratio(enriched["Cost (₹)"], enriched["Daily Budget (₹)"], 100.0)
 
     return enriched
 
@@ -124,35 +123,15 @@ def analyze_campaigns(
     for col in ("Hot Leads", "Warm Leads", "Cold Leads"):
         summary[col] = summary[col].fillna(0).astype(int)
 
-    summary["Valid Lead Rate (%)"] = (
-        summary["Valid CRM Leads"]
-        / summary["Total CRM Enquiries"].replace(0, pd.NA)
-        * 100
-    ).round(2)
-    summary["CTR (%)"] = (
-        summary["Clicks"] / summary["Impressions"].replace(0, pd.NA) * 100
-    ).round(2)
-    summary["Platform Conv. Rate (%)"] = (
-        summary["Platform Leads"] / summary["Clicks"].replace(0, pd.NA) * 100
-    ).round(2)
-    summary["Valid CRM Conv. Rate (%)"] = (
-        summary["Valid CRM Leads"] / summary["Clicks"].replace(0, pd.NA) * 100
-    ).round(2)
-    summary["Cost Per Platform Lead (₹)"] = (
-        summary["Total Spend (₹)"] / summary["Platform Leads"].replace(0, pd.NA)
-    ).round(2)
-    summary["Cost Per Valid Lead (₹)"] = (
-        summary["Total Spend (₹)"] / summary["Valid CRM Leads"].replace(0, pd.NA)
-    ).round(2)
-    summary["Avg Daily Spend (₹)"] = (
-        summary["Total Spend (₹)"] / summary["Active Days"].replace(0, pd.NA)
-    ).round(2)
-    summary["Daily Budget Utilisation (%)"] = (
-        summary["Total Spend (₹)"] / summary["Total Budget (₹)"].replace(0, pd.NA) * 100
-    ).round(2)
-    summary["Valid Leads / Day"] = (
-        summary["Valid CRM Leads"] / summary["Active Days"].replace(0, pd.NA)
-    ).round(2)
+    summary["Valid Lead Rate (%)"] = _safe_series_ratio(summary["Valid CRM Leads"], summary["Total CRM Enquiries"], 100.0)
+    summary["CTR (%)"] = _safe_series_ratio(summary["Clicks"], summary["Impressions"], 100.0)
+    summary["Platform Conv. Rate (%)"] = _safe_series_ratio(summary["Platform Leads"], summary["Clicks"], 100.0)
+    summary["Valid CRM Conv. Rate (%)"] = _safe_series_ratio(summary["Valid CRM Leads"], summary["Clicks"], 100.0)
+    summary["Cost Per Platform Lead (₹)"] = _safe_series_ratio(summary["Total Spend (₹)"], summary["Platform Leads"])
+    summary["Cost Per Valid Lead (₹)"] = _safe_series_ratio(summary["Total Spend (₹)"], summary["Valid CRM Leads"])
+    summary["Avg Daily Spend (₹)"] = _safe_series_ratio(summary["Total Spend (₹)"], summary["Active Days"])
+    summary["Daily Budget Utilisation (%)"] = _safe_series_ratio(summary["Total Spend (₹)"], summary["Total Budget (₹)"], 100.0)
+    summary["Valid Leads / Day"] = _safe_series_ratio(summary["Valid CRM Leads"], summary["Active Days"])
     summary["Meets CPL Goal (<= ₹800)"] = summary["Cost Per Valid Lead (₹)"].apply(
         lambda v: "Yes" if pd.notna(v) and v <= TARGET_MAX_COST_PER_VALID_LEAD else "No"
     )
@@ -209,17 +188,9 @@ def analyze_daily_performance(
     for col in int_cols:
         daily[col] = daily[col].fillna(0).astype(int)
 
-    daily["CTR (%)"] = (
-        daily["Clicks"] / daily["Impressions"].replace(0, pd.NA) * 100
-    ).round(2)
-    daily["Budget Utilisation (%)"] = (
-        daily["Total Spend (₹)"]
-        / daily["Total Daily Budget (₹)"].replace(0, pd.NA)
-        * 100
-    ).round(2)
-    daily["Cost Per Valid Lead (₹)"] = (
-        daily["Total Spend (₹)"] / daily["Valid Leads"].replace(0, pd.NA)
-    ).round(2)
+    daily["CTR (%)"] = _safe_series_ratio(daily["Clicks"], daily["Impressions"], 100.0)
+    daily["Budget Utilisation (%)"] = _safe_series_ratio(daily["Total Spend (₹)"], daily["Total Daily Budget (₹)"], 100.0)
+    daily["Cost Per Valid Lead (₹)"] = _safe_series_ratio(daily["Total Spend (₹)"], daily["Valid Leads"])
     daily["Meets Daily Lead Goal (>= 25)"] = daily["Valid Leads"].apply(
         lambda v: "Yes" if v >= TARGET_VALID_LEADS_PER_DAY else "No"
     )
