@@ -141,8 +141,17 @@ Covers phone validation, Junk/Duplicate/Valid/Interest rules, all 436 dataset re
 
 ---
 
-## Limitations
+## Engineering Decisions
+
+- **Deterministic Guardrails Over Raw LLM Autonomy**: `src/bid_suggester.py` enforces strict `<= 5%` auto-approval bounds and blocks autonomous creative edits, while `src/ai_engine.py` automatically falls back to deterministic rule outputs when `GEMINI_API_KEY` is absent or an API call fails.
+- **Source-Reconciled Attribution**: Platform-reported leads (`Leads (platform)`) and deduplicated CRM enquiries (`Valid CRM Leads`) are kept strictly separate across `campaign_analyzer.py`, `alert_engine.py`, and Excel formulas.
+- **Float64 Ratio Helper**: `_safe_series_ratio` in `src/campaign_analyzer.py` normalizes denominators and avoids pandas 3.x `NAType` rounding errors.
+
+---
+
+## Limitations & Future Improvements
 
 - **Credential-Gated Cloud Integrations:** Live Gemini API calls and live Google Sheets uploads require `GEMINI_API_KEY` / `GOOGLE_SHEETS_CREDENTIALS_PATH` plus `google-genai`, `gspread`, and `google-api-python-client`. When absent, UdaanOps runs in deterministic fallback mode and generates the local `.xlsx` workbook without fabricating cloud success.
 - **Simulated Ad Platform Mutations:** Change Log approvals do not push live bid/budget mutations to Google Ads or Meta Ads APIs.
 - **Static Keyword Rules in Fallback Mode:** Without live Gemini inference, subtle Valid enquiry phrasings outside deterministic keywords default to `Cold` (reflected transparently in the `73.68%` baseline interest accuracy on the 40-lead verification set).
+- **Future Improvements:** Add direct Google Ads / Meta Marketing API read-only connectors, background scheduled runs, and role-authenticated approval persistence in SQLite/PostgreSQL.
